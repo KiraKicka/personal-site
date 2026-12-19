@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-<style>path{stroke:#2B39D9}@media (prefers-color-scheme: dark){path{stroke:#9FB8FF}}</style>
-<path d="M16 3 L30 28 H2 Z" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+<style>.s{fill:none;stroke:#2B39D9;stroke-linejoin:miter}.f{fill:#2B39D9}@media (prefers-color-scheme: dark){.s{stroke:#9FB8FF}.f{fill:#9FB8FF}}</style>
+<rect class="s" x="7" y="2" width="18" height="18" stroke-width="2.1"/>
+<path class="s" d="M12.2 16 L16 6.2 L19.8 16 M13.4 13.4 H18.6" stroke-width="1.85"/>
+<line class="s" x1="16" y1="20" x2="16" y2="24" stroke-width="2.1"/>
+<path class="f" d="M11 29.5 H21 L16 23.8 Z"/>
+<line class="s" x1="3" y1="29.5" x2="29" y2="29.5" stroke-width="2.1"/>
 </svg>
